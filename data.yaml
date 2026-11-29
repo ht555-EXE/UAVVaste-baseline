@@ -1,0 +1,6 @@
+path: /Users/harrytlr/Documents/UAVVaste/yolo_masks
+train: train/
+val: val/
+test: test/
+names:
+  0: rubbish
