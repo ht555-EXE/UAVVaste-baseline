@@ -131,3 +131,5 @@ dmypy.json
 *.JPG
 *.jpg
 yolo_masks
+
+.DS_store
