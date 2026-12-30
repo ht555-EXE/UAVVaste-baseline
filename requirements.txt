@@ -7,3 +7,5 @@ torch
 torchvision
 tqdm
 ultralytics
+rfdetr
+rfdetr[train,loggers]
